@@ -2743,7 +2743,18 @@ body.item-modal-open {
 .modal-gallery-column { min-width: 0; align-self: start; }
 .modal-gallery-column .modal-main-image-container { height: min(65vh, 580px); }
 .modal-gallery-column .viewer-toolbar { justify-content: flex-end; }
-.modal-thumbnails { justify-content: flex-start; }
+.modal-thumbnails {
+    display: flex;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    justify-content: flex-start;
+    overflow-x: auto;
+    overflow-y: hidden;
+    overscroll-behavior-x: contain;
+}
+.modal-thumbnail { flex: 0 0 50px; }
 .modal-details-column {
     display: flex;
     flex-direction: column;
@@ -2758,7 +2769,7 @@ body.item-modal-open {
     padding: 4px 12px 18px 20px;
 }
 .modal-title {
-    margin: 0 0 10px;
+    margin: 0 0 3px;
     color: #333;
     font-size: 24px;
     line-height: 1.25;
@@ -2775,7 +2786,7 @@ body.item-modal-open {
 }
 .modal-info { margin: 0; padding: 0; }
 .modal-info-location { margin-top: 8px; padding: 10px 0; border-top: 1px solid #eee9e2; border-bottom: 1px solid #eee9e2; }
-.modal-info-row { display: grid; grid-template-columns: minmax(112px, .8fr) minmax(0, 1.2fr); gap: 10px; padding: 5px 0; font-size: 13px; line-height: 1.5; }
+.modal-info-row { display: grid; grid-template-columns: minmax(112px, .8fr) minmax(0, 1.2fr); gap: 10px; padding: 3px 0; font-size: 13px; line-height: 1.5; }
 .modal-info-row dt, .modal-info-row dd { margin: 0; font: inherit; color: #625b52; overflow-wrap: anywhere; }
 .modal-info-row dt { display: flex; align-items: center; gap: 5px; color: #81796f; }
 .modal-info-icon { width: 15px; height: 15px; margin: 0; vertical-align: middle; }
